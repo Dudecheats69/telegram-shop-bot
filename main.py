@@ -12,8 +12,8 @@ from telegram.ext import (
 )
 
 # --- CONFIGURATION ---
-BOT_TOKEN = "8936498171:AAFkokyE6xgpjps95yey6OKup_7SROlDj0U"
-ADMIN_ID = 8719790300  # Replace with your actual Telegram User ID
+BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+ADMIN_ID = 123456789  # Replace with your actual Telegram User ID
 
 # --- LOGGING ---
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
